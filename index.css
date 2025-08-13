@@ -4,9 +4,10 @@
 }
 
 body {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   font-family: "Raleway", sans-serif;
+  background: linear-gradient(300deg, #d35400, #ffeac9);
 }
 
 input, button {
@@ -23,8 +24,8 @@ img {
   display: flex;
   flex-direction: column;
   gap: 40px;
-  background: linear-gradient(300deg, #d35400, #ffeac9);
   width: 100%;
+  padding-bottom: 35px;
 }
 
 .main_p {
@@ -38,6 +39,14 @@ div > p {
   font-size: 24px;
   font-weight: 600;
   color: #46493a;
+}
+
+.flower {
+  background-image: url('flower-bg-img.avif');
+  background-position: center;
+  min-height: 100vh;
+  width: 60%;
+  background-size: cover;
 }
 
 form {
@@ -99,6 +108,10 @@ section > p:last-of-type {
   font-weight: 600;
   font-size: 16px;
   color: #45483b;
+}
+
+section {
+  flex-flow: wrap;
 }
 
 button {
