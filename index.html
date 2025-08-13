@@ -21,39 +21,39 @@
       </p>
     </div>
 
-    <form id="form" action="#">
+    <form id="myform" action="#">
       <h2>Let's do this!</h2>
       <section>
         <div class="fild-row">
           <div class="field">
             <label for="first-name">First Name</label>
-            <input type="text" name="first-name" id="user-first-name">
+            <input type="text" name="first-name" id="user-first-name" placeholder="e.g. Roberta">
           </div>
 
           <div class="field">
             <label for="last-name">Last Name</label>
-            <input type="text" name="user-last-name" id="last-name">
+            <input type="text" name="user-last-name" id="last-name" placeholder="e.g. Santiago">
           </div>
 
           <div class="field">
             <label for="mail">Email</label>
-            <input type="email" name="user-mail" id="mail">
+            <input type="email" name="user-mail" id="mail" placeholder="e.g. robertasantiago234@gmail.com">
           </div>
         </div>
         <div class="fild-row">
           <div class="field">
             <label for="phone-number">Phone Number</label>
-            <input type="tel" id="phone-number" name="user-phone-number">
+            <input type="tel" id="phone-number" name="user-phone-number" minlength="9" maxlength="9" placeholder="e.g. 55 192 34953948">
           </div>
 
           <div class="field">
-            <label for="pwd">Password</label>
-            <input type="password" name="user-pwd" id="pwd">
+            <label for="pwd">Password <span>(lowercase letters & numbers only)</span></label>
+            <input type="password" name="user-pwd" id="pwd" pattern="^(?=.*[a-z])(?=.*\d)[a-z0-9]+$" required>
           </div>
 
           <div class="field">
             <label for="pwd">Confirm Password</label>
-            <input type="password" name="user-pwd" id="pwd">
+            <input type="password" name="user-pwd" id="pwd" pattern="^(?=.*[a-z])(?=.*\d)[a-z0-9]+$" required>
           </div>
         </div>
       </section>
